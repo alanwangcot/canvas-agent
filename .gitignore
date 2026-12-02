@@ -1,0 +1,12 @@
+node_modules/
+dist/
+coverage/
+*.log
+*.tgz
+.DS_Store
+
+# Login sessions are as good as a password: never commit them.
+session-*.json
+token-*.json
+.canvas-agent*/
+browser-profile-*/

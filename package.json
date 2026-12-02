@@ -1,0 +1,62 @@
+{
+  "name": "canvas-agent",
+  "version": "0.1.0",
+  "description": "Canvas LMS from the terminal and from AI agents: sign in through your school's own login (or an access token), then check deadlines, download files, read grades and, with your OK, submit work.",
+  "license": "MIT",
+  "author": "Alan Wang",
+  "homepage": "https://github.com/alanwangcot/canvas-agent#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/alanwangcot/canvas-agent.git"
+  },
+  "bugs": {
+    "url": "https://github.com/alanwangcot/canvas-agent/issues"
+  },
+  "keywords": [
+    "canvas",
+    "canvas-lms",
+    "instructure",
+    "lms",
+    "cli",
+    "agent-skill",
+    "ai-agent"
+  ],
+  "private": true,
+  "type": "module",
+  "bin": {
+    "canvas-agent": "./dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "skills",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "dev": "tsx src/cli.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "verify": "npm run typecheck && npm run build && npm test",
+    "browser:install": "playwright-core install chromium"
+  },
+  "dependencies": {
+    "@joplin/turndown-plugin-gfm": "^1.0.71",
+    "commander": "^15.1.0",
+    "playwright-core": "^1.65.2",
+    "turndown": "^7.2.5"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.7",
+    "@types/turndown": "^5.0.6",
+    "tsx": "^4.23.15",
+    "typescript": "~6.0",
+    "vitest": "^5.1.2"
+  },
+  "allowScripts": {
+    "esbuild@0.28.2": true
+  }
+}
